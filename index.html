@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGIS TK & PAUD - Kelurahan Tunjungsekar</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="container text-center">
+            <h5 class="text-uppercase text-accent fw-bold mb-3">Sistem Informasi Geografis</h5>
+            <h1 class="display-4 fw-bold mb-3 hero-text-shadow">Peta Tematik Persebaran TK & PAUD</h1>
+            <p class="lead mb-4 hero-text-shadow">WebGIS Interaktif Satuan Pendidikan Anak Usia Dini<br>di Kelurahan Tunjungsekar, Kota Malang.</p>
+            
+            <div class="row justify-content-center mb-5 g-3">
+                <div class="col-auto">
+                    <div class="stat-badge text-white">
+                        <h3 class="fw-bold mb-0"><span class="counter" data-target="10">0</span>+</h3>
+                        <small>Fasilitas Pendidikan</small>
+                    </div>
+                </div>
+                <div class="col-auto">
+                    <div class="stat-badge text-white">
+                        <h3 class="fw-bold mb-0"><span class="counter" data-target="7">0</span></h3>
+                        <small>Layer Peta</small>
+                    </div>
+                </div>
+                <div class="col-auto">
+                    <div class="stat-badge text-white">
+                        <h3 class="fw-bold mb-0"><span class="counter" data-target="100">0</span>%</h3>
+                        <small>Data Terverifikasi</small>
+                    </div>
+                </div>
+            </div>        
+
+            <a href="#tujuan" class="btn btn-primary btn-lg rounded-pill px-5 shadow">
+                <i class="bi bi-arrow-down-circle me-2"></i> Mulai Jelajahi
+            </a>
+        </div>
+    </header>
+
+    <section id="tujuan" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-primary">Tujuan & Manfaat</h2>
+                <p class="text-muted">Analisis spasial untuk pendidikan yang lebih merata</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm p-3 text-center feature-card">
+                        <div class="icon-box text-primary mb-3"><i class="bi bi-geo-alt-fill fs-1"></i></div>
+                        <h5 class="fw-bold">Analisis Keterjangkauan</h5>
+                        <p class="small text-muted">Mengidentifikasi wilayah permukiman yang belum terjangkau oleh layanan fasilitas PAUD dan TK.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm p-3 text-center feature-card">
+                        <div class="icon-box text-success mb-3"><i class="bi bi-graph-up-arrow fs-1"></i></div>
+                        <h5 class="fw-bold">Perencanaan Strategis</h5>
+                        <p class="small text-muted">Menyediakan landasan data spasial bagi pemerintah dalam menentukan lokasi pembangunan sekolah baru.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm p-3 text-center feature-card">
+                        <div class="icon-box text-warning mb-3"><i class="bi bi-people-fill fs-1"></i></div>
+                        <h5 class="fw-bold">Aksesibilitas Informasi</h5>
+                        <p class="small text-muted">Memudahkan orang tua dalam mencari referensi lokasi, rute terdekat, dan profil sekolah.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm p-3 text-center feature-card">
+                        <div class="icon-box text-danger mb-3"><i class="bi bi-clipboard-data-fill fs-1"></i></div>
+                        <h5 class="fw-bold">Monitoring & Evaluasi</h5>
+                        <p class="small text-muted">Memantau perkembangan distribusi fasilitas pendidikan secara berkala untuk mendukung pemerataan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="interaktif" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4">
+                    <img src="assets/KELURAHAN_TUNJUNGSEKAR.png" alt="Layout Peta Statis" class="img-fluid rounded shadow-lg border border-3">
+                    <p class="text-center text-muted mt-2 fst-italic small">Tampilan Layout Cetak Peta</p>
+                </div>
+                <div class="col-lg-6">
+                    <span class="badge bg-warning text-dark mb-2">Fitur Utama</span>
+                    <h2 class="fw-bold mb-3">Peta Interaktif WebGIS</h2>
+                    <p class="lead text-muted">Klik tombol di bawah untuk masuk ke peta digital. Dilengkapi fitur:</p>
+                    <ul class="list-unstyled mb-4">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Popup Informasi Sekolah Lengkap</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Layer Jalan Menuju Lokasi</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Fitur Pencarian Lokasi</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Pengukuran Jarak</li>
+                    </ul>
+                    
+                    <div class="d-grid gap-2 d-md-block">
+                        <a href="peta_web/index.html" class="btn btn-primary btn-lg me-md-2 shadow-sm">
+                            <i class="bi bi-map-fill me-2"></i> Buka Peta Interaktif
+                        </a>
+                        <a href="assets/laporan_analisis.pdf" download class="btn btn-outline-danger btn-lg">
+                            <i class="bi bi-file-earmark-pdf-fill me-2"></i> Unduh Laporan Analisis
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Daftar Satuan Pendidikan</h2>
+                <p class="text-muted">Data sekolah TK & PAUD di Kelurahan Tunjungsekar</p>
+            </div>
+            
+           <div class="row g-3" id="daftar-sekolah">
+                
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm border-0 listing-card">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-primary">TK IMPIANKU 1</h5>
+                            <p class="card-text text-muted small mb-1"><i class="bi bi-geo-alt-fill me-1"></i> Jl. Ikan Tombro Sel. II Gg. 2 No.100</p>
+                            <p class="card-text small mb-0"><i class="bi bi-telephone-fill me-1"></i> 0812-3456-4227</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm border-0 listing-card">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-primary">TK Islam Sabilillah Malang 2</h5>
+                            <p class="card-text text-muted small mb-1"><i class="bi bi-geo-alt-fill me-1"></i> Jl. Terusan Piranha Atas No.137</p>
+                            <p class="card-text small mb-0"><i class="bi bi-telephone-fill me-1"></i> 0813-3300-3643</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm border-0 listing-card">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-primary">TK Islam Darul Karomah</h5>
+                            <p class="card-text text-muted small mb-1"><i class="bi bi-geo-alt-fill me-1"></i> Jl. Simp.Piranha Atas No.16 B</p>
+                            <p class="card-text small mb-0"><i class="bi bi-telephone-fill me-1"></i> (0341) 402255</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm border-0 listing-card">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-primary">Tulip Cendekia</h5>
+                            <p class="card-text text-muted small mb-1"><i class="bi bi-geo-alt-fill me-1"></i> Jl. Ikan Piranha Atas No.232</p>
+                            <p class="card-text small mb-0"><i class="bi bi-telephone-fill me-1"></i> (0341) 480034</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm border-0 listing-card">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-primary">Sekar Indah YBPK</h5>
+                            <p class="card-text text-muted small mb-1"><i class="bi bi-geo-alt-fill me-1"></i> Jl. Ikan Piranha Atas No.99A</p>
+                            <p class="card-text small mb-0"><i class="bi bi-telephone-fill me-1"></i> (0341) 472718</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm border-0 listing-card">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-primary">KB & TK Permata Iman 2</h5>
+                            <p class="card-text text-muted small mb-1"><i class="bi bi-geo-alt-fill me-1"></i> Jl. Ikan Kakap No.90</p>
+                            <p class="card-text small mb-0"><i class="bi bi-telephone-fill me-1"></i> (0341) 489090</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 extra-sekolah d-none">
+                    <div class="card h-100 shadow-sm border-0 listing-card">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-primary">TK Islam Mujahidin Malang</h5>
+                            <p class="card-text text-muted small mb-1"><i class="bi bi-geo-alt-fill me-1"></i> Jl. Ikan Hiu IV</p>
+                            <p class="card-text small mb-0"><i class="bi bi-telephone-fill me-1"></i> 0838-3482-5490</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 extra-sekolah d-none">
+                    <div class="card h-100 shadow-sm border-0 listing-card">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-primary">TK CITRA BANGSA</h5>
+                            <p class="card-text text-muted small mb-1"><i class="bi bi-geo-alt-fill me-1"></i> Jl. Ikan Tombro No.34</p>
+                            <p class="card-text small mb-0"><i class="bi bi-telephone-fill me-1"></i> (0341) 405052</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 extra-sekolah d-none">
+                    <div class="card h-100 shadow-sm border-0 listing-card">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-primary">Pos PAUD CEMPAKA</h5>
+                            <p class="card-text text-muted small mb-1"><i class="bi bi-geo-alt-fill me-1"></i> Jl. Hiu Raya No.24A</p>
+                            <p class="card-text small mb-0"><i class="bi bi-telephone-fill me-1"></i> 0838-3482-5490</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 extra-sekolah d-none">
+                    <div class="card h-100 shadow-sm border-0 listing-card">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-primary">PAUD - TA Al - Falach</h5>
+                            <p class="card-text text-muted small mb-1"><i class="bi bi-geo-alt-fill me-1"></i> Jl. Ikan Tombro</p>
+                            <p class="card-text small mb-0"><i class="bi bi-telephone-fill me-1"></i> 0878-5984-3019</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-4">
+                <button id="btnLoadMore" class="btn btn-outline-primary rounded-pill px-4 py-2">
+                    <i class="bi bi-chevron-down me-2"></i> Lihat Semua Sekolah
+                </button>
+            </div>
+    </section>
+    <section class="py-5">
+        <div class="container">
+            <div class="card border-0 shadow rounded-4 overflow-hidden bg-white mx-auto" style="max-width: 800px;">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-4 text-center p-4 bg-primary text-white h-100 d-flex flex-column justify-content-center">
+                        <img src="assets/1.jpg" class="img-fluid rounded-circle border border-4 border-white mb-3 img-profil" alt="Foto Profil">
+                        <h4 class="fw-bold mb-0">Puspita Mega Lestari</h4>
+                        <p class="mb-0 text-white-50">Mahasiswa Teknik Informatika</p>
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body p-4">
+                            <h5 class="card-title fw-bold mb-3">Tentang Pengembang</h5>
+                            <p class="card-text text-muted">
+                                Proyek ini dibuat sebagai bagian dari studi Sistem Informasi Geografis untuk memetakan fasilitas pendidikan anak di Kelurahan Tunjungsekar. Dibuat dengan QGIS dan Web Technologies.
+                            </p>
+                            <hr>
+                            <div class="row">
+                                <div class="col-6">
+                                    <p class="mb-1 fw-bold small">NIM</p>
+                                    <p class="text-muted small">23201291</p>
+                                </div>
+                                <div class="col-6">
+                                    <p class="mb-1 fw-bold small">Kampus</p>
+                                    <p class="text-muted small">Institut Teknologi dan Bisnis Asia</p>
+                                </div>
+                            </div>
+                            <div class="mt-3">
+                                <a href="https://www.instagram.com/anginlangit_?igsh=ZGJzNmc0YWgzc3Q4" class="btn btn-outline-primary btn-sm rounded-pill me-2"><i class="bi bi-instagram"></i> Instagram</a>
+                                <a href="https://wa.me/6287823089715" class="btn btn-outline-success btn-sm rounded-pill"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-1">&copy; <span id="tahun"></span> Peta Tematik TK & PAUD Kelurahan Tunjungsekar</p>
+            <small class="text-white-50">Dibuat untuk pendidikan Indonesia</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+/* Update: Agar scroll halaman terasa halus */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Import font global */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* HERO SECTION - UPDATE BLUR & TEXT */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: white;
+    padding-top: 60px;
+}
+
+/* Layer Background (Gambar + Blur + Overlay Gelap) */
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    /* Ganti '../assets/background.jpg' sesuai lokasi gambarmu */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../assets/bg_peta.jpg');
+    background-size: cover;
+    background-position: center;
+    
+    /* EFEK BLUR */
+    filter: blur(5px); 
+    
+    /* Scale up agar pinggiran blur tidak terlihat */
+    transform: scale(1.1);
+    
+    z-index: 0;
+}
+
+/* Memastikan Konten Teks berada di atas layer blur */
+.hero-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* TEXT STYLING HERO (Agar Tulisan Terbaca Jelas & Elegan) */
+.hero-text-shadow {
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.text-accent {
+    color: #ffc107; /* Warna Kuning Emas */
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.9);
+    letter-spacing: 2px;
+}
+
+/* STAT BADGE (Kotak Angka) */
+.stat-badge {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 15px 25px;
+    border-radius: 15px;
+    min-width: 140px;
+    margin-bottom: 10px;
+}
+
+/* Font angka agar lebih tebal & menonjol */
+.stat-badge h3 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    text-shadow: 0px 2px 5px rgba(0,0,0,0.5);
+}
+
+/* FEATURE CARDS */
+.feature-card {
+    transition: transform 0.3s ease;
+}
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+/* DAFTAR SEKOLAH */
+.listing-card {
+    transition: all 0.2s;
+    border-left: 4px solid #0d6efd !important;
+}
+.listing-card:hover {
+    background-color: #fff;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* FOTO PROFIL */
+.img-profil {
+    width: 120px; 
+    height: 120px; 
+    object-fit: cover;
+}
+
+/* Animasi Fade In untuk item yang baru muncul */
+.animate-fade-in {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px); /* Muncul dari sedikit bawah */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
